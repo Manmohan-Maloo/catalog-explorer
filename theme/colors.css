@@ -1,0 +1,35 @@
+/* ============================================================
+   Design Tokens — 15 colors, light warm-beige theme only.
+   Imported by app/globals.css, which maps these via @theme inline
+   to Tailwind utility classes. Change a value here and every
+   Tailwind utility that references it updates automatically.
+   ============================================================ */
+
+:root {
+  /* ── Backgrounds ──────────────────────────────────────── */
+  --color-background:        #faf7f0;   /* warm ivory canvas    */
+  --color-surface:           #fffef9;   /* warm white card      */
+  --color-surface-raised:    #f0ebe0;   /* sandy hover / chip   */
+
+  /* ── Text ─────────────────────────────────────────────── */
+  --color-foreground:        #2c1f14;   /* deep espresso text   */
+  --color-foreground-subtle: #6b5040;   /* warm brown secondary */
+  --color-muted:             #a8917e;   /* taupe placeholder    */
+
+  /* ── Border ───────────────────────────────────────────── */
+  --color-border:            #d9cfc2;   /* warm sand border     */
+
+  /* ── Brand ────────────────────────────────────────────── */
+  --color-primary:           #7c5535;   /* cognac / chestnut    */
+  --color-primary-fg:        #ffffff;
+
+  /* ── Status ───────────────────────────────────────────── */
+  --color-danger:            #b84040;   /* warm red             */
+  --color-danger-fg:         #ffffff;
+  --color-success:           #4a7c4e;   /* earthy sage green    */
+  --color-warning:           #b8862a;   /* warm amber           */
+
+  /* ── Misc ─────────────────────────────────────────────── */
+  --color-star:              #c8921e;   /* golden tan           */
+  --color-overlay:           rgba(44, 31, 20, 0.45);
+}
